@@ -1,6 +1,6 @@
 [project]
 name = "genmagic"
-description = "Images, video, speech, music and text from 450+ AI models (Veo, Kling, Seedance, Nano Banana, GPT Image, FLUX, Claude, GPT and more) with one GenMagic API key and one pay-as-you-go balance. Image-to-image and image-to-video included."
+description = "Images, cutouts, video, speech, music and text from 450+ AI models (HappyWan, Wan, Veo, Seedance, Nano Banana, GPT Image, FLUX, Lyria, Claude and more) with one GenMagic API key and one pay-as-you-go balance. Image-to-image and image-to-video included."
 version = "1.0.0"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"

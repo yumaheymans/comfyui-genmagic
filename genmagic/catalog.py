@@ -22,10 +22,10 @@ RETRY_SECONDS = 60
 
 # Used only while the live catalog cannot be read.
 FALLBACK: dict[str, list[str]] = {
-    "image": ["google/gemini-nano-banana-2.1", "openai/gpt-image-2", "black-forest-labs/flux-3-image", "bytedance-seed/seedream-5-0-flash", "recraft/recraft-v4.1-flash"],
-    "video": ["google/veo-3.1", "google/veo-3.1-fast", "kwaivgi/kling-v3.0-pro", "bytedance/seedance-2.0-fast", "minimax/hailuo-3"],
+    "image": ["google/gemini-nano-banana-3", "openai/gpt-image-2.6-sunburst", "black-forest-labs/flux-3-1-image", "bytedance-seed/seedream-5-5", "recraft/recraft-v4.1-flash", "recraft/remove-background"],
+    "video": ["alibaba/happywan", "alibaba/wan-3.0", "google/veo-3.1", "bytedance/seedance-2.5-flash", "black-forest-labs/flux-3-1-video", "minimax/hailuo-3"],
     "speech": ["openai/gpt-audio-mini", "openai/gpt-audio"],
-    "music": ["google/lyria-3-clip-preview", "google/lyria-3-pro-preview"],
+    "music": ["google/lyria-4", "google/lyria-3-pro-preview", "google/lyria-3-clip-preview"],
     "text": ["anthropic/claude-sonnet-5.5", "openai/gpt-6.1-sol", "google/gemini-3.5-flash", "anthropic/claude-haiku-5.5"],
 }
 
